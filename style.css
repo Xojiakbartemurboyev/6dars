@@ -1,0 +1,98 @@
+body {
+  margin: 0;
+  padding: 0;
+  background: linear-gradient(145deg, #0f0c29, #302b63, #24243e); /* Elegant dark gradient */
+  color: #f97316; /* Main text color - warm orange */
+  font-family: 'Share Tech Mono', monospace;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 100vh;
+  overflow: hidden;
+}
+
+.container {
+  background: rgba(20, 20, 30, 0.85); /* Slight blur-dark */
+  border: 2px solid #ff5722; /* Neon orange border */
+  border-radius: 16px;
+  padding: 30px 25px;
+  box-shadow: 0 0 35px #ff5722;
+  max-width: 480px;
+  width: 90%;
+  backdrop-filter: blur(8px);
+  animation: flickerBox 3s infinite;
+  transition: all 0.3s ease-in-out;
+}
+
+@keyframes flickerBox {
+  0%, 100% { box-shadow: 0 0 18px #ff7043; }
+  50% { box-shadow: 0 0 45px #ff5722; }
+}
+
+.title {
+  font-family: 'Creepster', cursive;
+  font-size: 36px;
+  text-align: center;
+  margin-bottom: 25px;
+  color: #ff5722;
+  text-shadow: 0 0 12px #ff7043, 0 0 25px #ffab91;
+  letter-spacing: 1px;
+  animation: flickerText 1.5s infinite;
+}
+
+@keyframes flickerText {
+  0%, 100% { opacity: 1; }
+  50% { opacity: 0.85; }
+}
+
+button {
+  width: 100%;
+  padding: 14px;
+  background: linear-gradient(135deg, #ff6f00, #ff8f00);
+  border: none;
+  color: white;
+  font-weight: bold;
+  font-size: 16px;
+  border-radius: 10px;
+  cursor: pointer;
+  box-shadow: 0 0 12px #ff8f00;
+  transition: all 0.3s ease-in-out;
+}
+
+button:hover {
+  background: linear-gradient(135deg, #ff8f00, #ffb300);
+  box-shadow: 0 0 24px #ff9100;
+  transform: scale(1.03);
+}
+
+.info {
+  margin-top: 20px;
+  color: #f9d3b4;
+  font-size: 15px;
+  text-shadow: 0 0 4px rgba(255, 183, 77, 0.4);
+}
+
+#map {
+  height: 260px;
+  margin-top: 20px;
+  border-radius: 12px;
+  border: 2px solid #ff6d00;
+  box-shadow: 0 0 24px #ff6d00;
+  transition: transform 0.3s ease;
+}
+
+#map:hover {
+  transform: scale(1.01);
+}
+
+/* Mobil qurilmalar uchun */
+@media (max-width: 480px) {
+  .title {
+    font-size: 28px;
+  }
+
+  button {
+    font-size: 15px;
+    padding: 12px;
+  }
+}
